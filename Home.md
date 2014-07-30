@@ -13,3 +13,4 @@ TODO:
 - Lightnings changes
 - Credits/Logo removal
 - Animation
+- Screenshots in 10-bit
