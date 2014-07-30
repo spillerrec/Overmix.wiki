@@ -1,6 +1,6 @@
 ### Manual
 TODO:
-- Main interface
+- [Main interface](https://github.com/spillerrec/Overmix/wiki/Manual-%7C-Main-Interface)
 - Pre-/post-processing
 - Merging options
 - Rendering options
