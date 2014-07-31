@@ -3,7 +3,7 @@
 - [Merging options](https://github.com/spillerrec/Overmix/wiki/Manual-%7C-Merging-options)
 - [Pre- and post-processing](https://github.com/spillerrec/Overmix/wiki/Manual-%7C-Pre--and-post-processing)
 - [Rendering options](https://github.com/spillerrec/Overmix/wiki/Manual-%7C-Rendering-options)
-- Color options
+- [Color options](https://github.com/spillerrec/Overmix/wiki/Manual-%7C-Color-options)
 
 ### Tutorials
 TODO:
