@@ -6,7 +6,7 @@
 - [Color options](https://github.com/spillerrec/Overmix/wiki/Manual-%7C-Color-options)
 
 ### Tutorials
-- [Demosiacing](https://github.com/spillerrec/Overmix/wiki/Tutorial-%7C-Demosiacing)
+- [Demosaicing](https://github.com/spillerrec/Overmix/wiki/Tutorial-%7C-Demosaicing)
 
 TODO:
 - Normal stitching
