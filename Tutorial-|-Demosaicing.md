@@ -18,9 +18,9 @@ To get good results, your slide should:
 - Do not contain any animation in the censored area. It does work but the results are not nearly as good.
 - Be censored in the specific way mentioned in the blog post so there are still high frequency information in each image.
 
-![](images/mosaic-hr.png) Original
-![](images/mosaic-sample.png) Good, the mosaics change rapidly from frame to frame
-![](images/mosaic-blur.png) Bad, the mosaics are blurred
+![](images/mosaic-hr.gif) Original
+![](images/mosaic-sample.gif) Good, the mosaics change rapidly from frame to frame
+![](images/mosaic-blur.gif) Bad, the mosaics are blurred
 
 Examples to try out:
 - Worksafe syntetic example used in this tutorial: [pixelated-kurisu.zip](https://mega.nz/#!txcGRRBa!y3YBc-Wq5oqN0i-iDP4WvF0EQyjtgnJMCRg9GQEaf_c) Drag and drop the `#align.xml.overmix` file into Overmix which contains the correct alignment.
