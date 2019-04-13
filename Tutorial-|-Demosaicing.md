@@ -19,7 +19,9 @@ To get good results, your slide should:
 - Be censored in the specific way mentioned in the blog post so there are still high frequency information in each image.
 
 ![](images/mosaic-hr.gif) Original
+
 ![](images/mosaic-sample.gif) Good, the mosaics change rapidly from frame to frame
+
 ![](images/mosaic-blur.gif) Bad, the mosaics are blurred
 
 Examples to try out:
